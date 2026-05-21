@@ -20,6 +20,14 @@ public class Prime {
         }else{
             System.out.println("The given number is not a prime number.");
         }
+
+        //count digit
+        int count=0;
+        while(num!=0){
+            num/=10;
+            count++;
+        }
+        System.out.print("Number of digit in the given number: "+count);
         sc.close();
     }
 }
